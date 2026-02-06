@@ -1,0 +1,106 @@
+.hero-product-container {
+  padding: 0;
+}
+
+.hero-product-container .hero-product-wrapper {
+  max-width: unset;
+  padding: 0;
+}
+
+.hero-product {
+  padding: 60px 24px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Image row */
+.hero-product > div:first-child picture {
+  display: block;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.hero-product > div:first-child img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+
+/* Heading row - bold text styled as h1 */
+.hero-product > div:nth-child(2) p {
+  font-family: var(--heading-font-family);
+  font-weight: var(--heading-font-weight);
+  font-size: var(--heading-font-size-xxl);
+  line-height: var(--heading-line-height);
+  letter-spacing: var(--h1-letter-spacing);
+  color: var(--text-color);
+  margin-bottom: 16px;
+}
+
+/* Description row */
+.hero-product > div:nth-child(3) p {
+  color: var(--text-color-muted);
+  font-size: var(--body-font-size-m);
+  max-width: 500px;
+  margin-bottom: 24px;
+}
+
+/* CTA row */
+.hero-product > div:nth-child(4) {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.hero-product > div:nth-child(4) .button-container {
+  margin: 0;
+}
+
+.hero-product > div:nth-child(4) a.button {
+  margin: 0;
+}
+
+/* Secondary CTA (Watch Overview) */
+.hero-product > div:nth-child(4) p:last-child a:not(.button) {
+  color: var(--text-color);
+  font-weight: 500;
+  font-size: var(--button-font-size);
+}
+
+@media (width >= 900px) {
+  .hero-product {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto;
+    gap: 0 48px;
+    align-items: center;
+    padding: 80px 32px 60px;
+  }
+
+  /* Image: right column, spanning all rows */
+  .hero-product > div:first-child {
+    grid-column: 2;
+    grid-row: 1 / -1;
+    align-self: center;
+  }
+
+  /* Heading: left column row 1 */
+  .hero-product > div:nth-child(2) {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  /* Description: left column row 2 */
+  .hero-product > div:nth-child(3) {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  /* CTAs: left column row 3 */
+  .hero-product > div:nth-child(4) {
+    grid-column: 1;
+    grid-row: 3;
+  }
+}

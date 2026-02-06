@@ -1,0 +1,42 @@
+{
+  "variantName": "carousel-showcase",
+  "baseBlock": "carousel",
+  "version": "1.0.0",
+  "created": "2026-02-05T23:35:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://frame.io/",
+    "originPage": "Frame.io Homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "spacious",
+    "purpose": "feature-showcase",
+    "imagePattern": "large",
+    "textLength": "medium"
+  },
+  "contentPattern": {
+    "structure": "image + heading + description per slide",
+    "headingMaxLength": 30,
+    "descriptionMaxLength": 200,
+    "buttonCount": 0,
+    "imageCount": 3
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "product feature showcases with screenshots",
+      "presentation-style carousels",
+      "tabbed feature descriptions with images"
+    ],
+    "notSuitableFor": [
+      "simple image galleries",
+      "testimonial sliders",
+      "blog post carousels"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-02-05T23:35:00.000Z"
+  }
+}

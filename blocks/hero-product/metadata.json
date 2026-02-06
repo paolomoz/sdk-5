@@ -1,0 +1,42 @@
+{
+  "variantName": "hero-product",
+  "baseBlock": "hero",
+  "version": "1.0.0",
+  "created": "2026-02-05T23:35:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://frame.io/",
+    "originPage": "Frame.io Homepage",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "spacious",
+    "purpose": "product-hero",
+    "imagePattern": "noimg",
+    "textLength": "medium"
+  },
+  "contentPattern": {
+    "structure": "heading + paragraph + 2 CTAs",
+    "headingMaxLength": 60,
+    "descriptionMaxLength": 200,
+    "buttonCount": 2,
+    "imageCount": 0
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "SaaS product homepages",
+      "dark-themed landing pages",
+      "product launch pages with prominent CTAs"
+    ],
+    "notSuitableFor": [
+      "light-themed blog pages",
+      "pages with background hero images",
+      "minimal text-only heroes"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-02-05T23:35:00.000Z"
+  }
+}

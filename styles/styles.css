@@ -11,94 +11,116 @@
  */
 
 :root {
-  /* WKND Trendsetters Design Tokens */
+  /* Frame.io Design Tokens */
 
   /* colors */
-  --background-color: #fff;
-  --light-color: #f7f8f5;
+  --background-color: #000;
+  --light-color: #121218;
   --dark-color: #000;
-  --text-color: #000;
-  --text-color-inverse: #fff;
-  --text-color-muted: rgba(255, 255, 255, 0.7);
-  --link-color: #000;
-  --link-hover-color: #000;
-  --accent-color: #f4fe8b;
-  --accent-color-transparent: rgba(244, 254, 139, 0.5);
-  --accent-color-bg: rgba(244, 254, 139, 0.1);
+  --text-color: #fcfcfc;
+  --text-color-inverse: #000;
+  --text-color-muted: #dedfee;
+  --link-color: #fcfcfc;
+  --link-hover-color: #6199f6;
+  --accent-color: #6199f6;
+  --accent-color-secondary: #8952fd;
 
   /* fonts */
-  --body-font-family: "Instrument Sans", instrument-sans-fallback, sans-serif;
-  --heading-font-family: Syncopate, syncopate-fallback, sans-serif;
+  --body-font-family: inter, inter-fallback, sans-serif;
+  --heading-font-family: inter, inter-fallback, sans-serif;
+  --eyebrow-font-family: "Space Grotesk", space-grotesk-fallback, sans-serif;
 
   /* body sizes */
-  --body-font-size-m: 14.08px;
-  --body-font-size-s: 14.08px;
-  --body-font-size-xs: 14.08px;
-  --body-line-height: 1.6;
+  --body-font-size-m: 17px;
+  --body-font-size-s: 15px;
+  --body-font-size-xs: 13px;
+  --body-line-height: 1.45;
 
   /* heading sizes */
-  --heading-font-size-xxl: 90.4px;
-  --heading-font-size-xl: 45.28px;
-  --heading-font-size-l: 22.56px;
-  --heading-font-size-m: 22.56px;
-  --heading-font-size-s: 22.56px;
-  --heading-font-size-xs: 22.56px;
+  --heading-font-size-xxl: 56px;
+  --heading-font-size-xl: 38px;
+  --heading-font-size-l: 28px;
+  --heading-font-size-m: 22px;
+  --heading-font-size-s: 18px;
+  --heading-font-size-xs: 15px;
 
   /* heading properties */
-  --heading-font-weight: 400;
+  --heading-font-weight: 600;
   --heading-line-height: 1.04;
-  --h1-letter-spacing: -0.904px;
-  --h2-letter-spacing: -0.4528px;
-  --h3-letter-spacing: -0.2256px;
-  --h1-margin-bottom: 27.12px;
-  --h2-margin-top: 20px;
-  --h3-margin-bottom: 11.28px;
+  --h1-letter-spacing: -2.52px;
+  --h2-letter-spacing: -1.52px;
+  --h3-letter-spacing: -0.5px;
+  --h1-margin-bottom: 24px;
+  --h2-margin-top: 0;
+  --h3-margin-bottom: 12px;
 
   /* button properties */
-  --button-border-radius: 1600px;
-  --button-padding: 16px 24px;
-  --button-box-shadow: rgb(0, 0, 0) 0px 0px 0px 2px inset, var(--accent-color-transparent) 4px 4px 0px 0px;
-  --button-box-shadow-hover: rgb(0, 0, 0) 0px 0px 0px 2px inset, var(--accent-color-transparent) 7px 7px 0px 0px;
-  --button-background-hover: var(--accent-color-bg);
-  --button-transition: border-color 0.2s, color 0.2s, background-color 0.2s cubic-bezier(0.165, 0.84, 0.44, 1), box-shadow 0.2s;
+  --button-border-radius: 100px;
+  --button-padding: 12px 24px;
+  --button-font-weight: 600;
+  --button-font-size: 14px;
+  --button-letter-spacing: 0.14px;
+  --button-box-shadow: none;
+  --button-box-shadow-hover: none;
+  --button-background: #fcfcfc;
+  --button-background-hover: #dedfee;
+  --button-text-color: #000;
+  --button-transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
 
   /* link properties */
-  --link-transition: color 0.2s;
+  --link-transition: color 0.2s ease;
+
+  /* eyebrow properties */
+  --eyebrow-font-size: 12px;
+  --eyebrow-font-weight: 400;
+  --eyebrow-letter-spacing: 0.72px;
+  --eyebrow-text-transform: uppercase;
+  --eyebrow-color: var(--accent-color);
+  --eyebrow-line-height: 1;
 
   /* section spacing */
-  --section-padding: 128px 0;
+  --section-padding: 80px 0;
 
   /* nav height */
   --nav-height: 64px;
+
+  /* focus */
+  --focus-outline: 2px solid var(--accent-color);
+  --focus-outline-offset: 2px;
+
+  /* transitions */
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.2s ease;
+  --transition-slow: 0.3s ease;
 }
 
 /* fallback fonts */
 @font-face {
-  font-family: syncopate-fallback;
-  size-adjust: 95%;
-  src: local('Arial Narrow'), local('Helvetica Condensed'), local('Arial');
+  font-family: inter-fallback;
+  size-adjust: 107%;
+  src: local('Arial');
 }
 
 @font-face {
-  font-family: instrument-sans-fallback;
-  size-adjust: 100%;
+  font-family: space-grotesk-fallback;
+  size-adjust: 105%;
   src: local('Arial');
 }
 
 @media (width >= 900px) {
   :root {
-    /* body sizes */
-    --body-font-size-m: 18px;
-    --body-font-size-s: 16px;
-    --body-font-size-xs: 14px;
-
-    /* heading sizes */
-    --heading-font-size-xxl: 45px;
-    --heading-font-size-xl: 36px;
-    --heading-font-size-l: 28px;
-    --heading-font-size-m: 22px;
+    /* heading sizes - desktop */
+    --heading-font-size-xxl: 72px;
+    --heading-font-size-xl: 48px;
+    --heading-font-size-l: 32px;
+    --heading-font-size-m: 24px;
     --heading-font-size-s: 20px;
-    --heading-font-size-xs: 18px;
+    --heading-font-size-xs: 16px;
+
+    /* body sizes - desktop */
+    --body-font-size-m: 17px;
+    --body-font-size-s: 15px;
+    --body-font-size-xs: 13px;
   }
 }
 
@@ -109,7 +131,9 @@ body {
   color: var(--text-color);
   font-family: var(--body-font-family);
   font-size: var(--body-font-size-m);
-  line-height: 1.6;
+  line-height: var(--body-line-height);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body.appear {
@@ -142,6 +166,7 @@ h6 {
   font-weight: var(--heading-font-weight);
   line-height: var(--heading-line-height);
   scroll-margin: 40px;
+  color: var(--text-color);
 }
 
 h1 {
@@ -164,7 +189,17 @@ h3 {
 
 h4 { font-size: var(--heading-font-size-m); }
 h5 { font-size: var(--heading-font-size-s); }
-h6 { font-size: var(--heading-font-size-xs); }
+
+h6 {
+  font-size: var(--heading-font-size-xs);
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+/* emphasis in headings renders as normal style (not italic) per Frame.io design */
+h2 em {
+  font-style: normal;
+}
 
 p,
 dl,
@@ -174,6 +209,7 @@ pre,
 blockquote {
   margin-top: 0.8em;
   margin-bottom: 0.25em;
+  color: var(--text-color-muted);
 }
 
 code,
@@ -215,7 +251,7 @@ a:hover {
 
 /* buttons */
 a.button:any-link,
-button {
+button.button {
   box-sizing: border-box;
   display: inline-block;
   max-width: 100%;
@@ -225,27 +261,33 @@ button {
   padding: var(--button-padding);
   font-family: var(--body-font-family);
   font-style: normal;
-  font-weight: 400;
+  font-weight: var(--button-font-weight);
+  font-size: var(--button-font-size);
+  letter-spacing: var(--button-letter-spacing);
   line-height: 1.2;
   text-align: center;
   text-decoration: none;
-  background-color: transparent;
-  color: var(--text-color);
+  background-color: var(--button-background);
+  color: var(--button-text-color);
   cursor: pointer;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  box-shadow: var(--button-box-shadow);
   transition: var(--button-transition);
 }
 
 a.button:hover,
 a.button:focus,
-button:hover,
-button:focus {
+button.button:hover,
+button.button:focus {
   background-color: var(--button-background-hover);
-  box-shadow: var(--button-box-shadow-hover);
   cursor: pointer;
+}
+
+a.button:focus-visible,
+button.button:focus-visible {
+  outline: var(--focus-outline);
+  outline-offset: var(--focus-outline-offset);
 }
 
 button:disabled,
@@ -255,10 +297,16 @@ button:disabled:hover {
 }
 
 a.button.secondary,
-button.secondary {
-  background-color: unset;
-  border: 2px solid currentcolor;
+button.button.secondary {
+  background-color: transparent;
+  border: 1px solid rgb(252 252 252 / 30%);
   color: var(--text-color);
+}
+
+a.button.secondary:hover,
+button.button.secondary:hover {
+  border-color: var(--text-color);
+  background-color: rgb(252 252 252 / 10%);
 }
 
 main img {
@@ -280,7 +328,7 @@ main img {
 
 /* sections */
 main > .section {
-  margin: 40px 0;
+  margin: 0;
 }
 
 main > .section > div {
@@ -302,21 +350,14 @@ main > .section:first-of-type {
 /* section metadata */
 main .section.light,
 main .section.highlight {
-  background-color: var(--background-color);
-  margin: 0;
-  padding: var(--section-padding);
-}
-
-main .section.grey, main .section.secondary {
   background-color: var(--light-color);
-  color: var(--text-color);
   margin: 0;
   padding: var(--section-padding);
 }
 
 main .section.dark {
   background-color: var(--dark-color);
-  color: var(--text-color-inverse);
+  color: var(--text-color);
   margin: 0;
   padding: var(--section-padding);
 }
@@ -327,7 +368,7 @@ main .section.dark h3,
 main .section.dark h4,
 main .section.dark h5,
 main .section.dark h6 {
-  color: var(--text-color-inverse);
+  color: var(--text-color);
 }
 
 main .section.dark p {
@@ -335,5 +376,5 @@ main .section.dark p {
 }
 
 main .section.dark a:any-link {
-  color: var(--text-color-inverse);
+  color: var(--text-color);
 }

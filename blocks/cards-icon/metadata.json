@@ -1,0 +1,42 @@
+{
+  "variantName": "cards-icon",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-02-05T23:35:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://frame.io/",
+    "originPage": "Frame.io Homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "compact",
+    "purpose": "feature-overview",
+    "imagePattern": "icon",
+    "textLength": "short"
+  },
+  "contentPattern": {
+    "structure": "icon + heading + description per card",
+    "headingMaxLength": 40,
+    "descriptionMaxLength": 150,
+    "buttonCount": 0,
+    "imageCount": 4
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "feature overview grids with icons",
+      "product capability summaries",
+      "service description cards"
+    ],
+    "notSuitableFor": [
+      "photo-heavy galleries",
+      "blog article listings",
+      "pricing comparison cards"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-02-05T23:35:00.000Z"
+  }
+}
